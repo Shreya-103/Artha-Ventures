@@ -39,6 +39,7 @@
   margin-bottom: 50px;
 }
 
+
 .service-info-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -368,5 +369,153 @@
 
   .dynamic-enquiry-form h2 {
     font-size: 22px;
+  }
+}
+
+
+/* ==========================================
+   SERVICE DETAILS - FINAL ALIGNMENT FIX
+========================================== */
+
+/* HERO */
+.service-detail-hero {
+  text-align: left;
+}
+
+.service-detail-hero .container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.service-detail-hero .section-title {
+  text-align: left;
+  width: 100%;
+  margin: 0 0 18px;
+}
+
+.service-detail-hero .section-description {
+  text-align: left;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 0 28px;
+  font-size: 17.5px;
+  line-height: 1.8;
+}
+
+/* HOW WE CAN ASSIST YOU */
+.service-overview {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 0 45px;
+}
+
+.service-overview .section-title {
+  text-align: left;
+  margin: 0 0 18px;
+}
+
+.service-overview .section-description {
+  width: 100%;
+  max-width: 850px;
+  margin: 0;
+  text-align: left;
+  font-size: 17.5px;
+  line-height: 1.85;
+}
+
+/* INFORMATION CARDS */
+.service-info-block {
+  height: 100%;
+}
+
+.service-info-block ul,
+.service-info-block ol {
+  font-size: 16.5px;
+  line-height: 1.85;
+}
+
+.service-info-block li {
+  padding-left: 3px;
+}
+
+/* FAQ */
+.service-faq details p {
+  font-size: 16.5px;
+  line-height: 1.85;
+}
+
+/* QUERY SECTION */
+.enquiry-layout {
+  grid-template-columns: 1fr 1.3fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.enquiry-intro {
+  position: sticky;
+  top: 110px;
+  text-align: left;
+}
+
+.enquiry-intro .section-title {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.enquiry-intro .section-description {
+  max-width: 480px;
+  margin: 0;
+  text-align: left;
+  font-size: 17.5px;
+  line-height: 1.85;
+}
+
+/* FORM SPACING */
+.dynamic-enquiry-form h2 {
+  margin: 0 0 14px;
+}
+
+.dynamic-enquiry-form > form > .form-note {
+  margin: 0 0 24px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.dynamic-form-group {
+  margin-bottom: 22px;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .enquiry-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .enquiry-intro {
+    position: static;
+  }
+
+  .enquiry-intro .section-description {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-overview {
+    margin-bottom: 35px;
+  }
+
+  .service-info-block ul,
+  .service-info-block ol,
+  .service-faq details p {
+    font-size: 16px;
+  }
+
+  .service-detail-hero .section-description,
+  .service-overview .section-description,
+  .enquiry-intro .section-description {
+    font-size: 16.5px;
   }
 }

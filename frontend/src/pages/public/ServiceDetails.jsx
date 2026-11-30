@@ -161,71 +161,32 @@ function ServiceDetails() {
               </p>
 
               <div className="dynamic-form-group">
-                <label htmlFor="customer-name">
-                  Full Name *
-                </label>
-                <input
-                  id="customer-name"
-                  name="name"
-                  value={customer.name}
-                  onChange={updateCustomer}
-                  minLength="2"
-                  maxLength="150"
-                  placeholder="Enter your full name"
-                  required
-                />
+                <label htmlFor="customer-name">Full Name*</label>
+                <input id="customer-name" name="name" value={customer.name} onChange={updateCustomer}
+                  minLength="2" maxLength="150" placeholder="Enter your full name" required/>
               </div>
 
               <div className="dynamic-form-group">
-                <label htmlFor="customer-phone">
-                  Mobile Number *
-                </label>
-                <input
-                  id="customer-phone"
-                  name="phone"
-                  type="tel"
-                  value={customer.phone}
-                  onChange={updateCustomer}
-                  placeholder="Enter your mobile number"
-                  pattern="[0-9+\-\s]{10,15}"
-                  required
-                />
+                <label htmlFor="customer-phone">Mobile Number*</label>
+                <input id="customer-phone" name="phone" type="tel" value={customer.phone} onChange={updateCustomer}
+                  placeholder="Enter your mobile number" pattern="[0-9+\-\s]{10,15}" required/>
               </div>
 
               <div className="dynamic-form-group">
-                <label htmlFor="customer-email">
-                  Email Address
-                </label>
-                <input
-                  id="customer-email"
-                  name="email"
-                  type="email"
-                  value={customer.email}
-                  onChange={updateCustomer}
-                  placeholder="Enter your email address"
-                />
+                <label htmlFor="customer-email">Email Address</label>
+                <input id="customer-email" name="email" type="email" value={customer.email} onChange={updateCustomer}
+                  placeholder="Enter your email address"/>
               </div>
 
               <div className="dynamic-form-group">
-                <label htmlFor="customer-message">
-                  Tell Us About Your Requirements *
-                </label>
-                <textarea
-                  id="customer-message"
-                  name="message"
-                  rows="4"
-                  value={customer.message}
-                  onChange={updateCustomer}
-                  placeholder="Briefly describe what assistance you need..."
-                  required
-                />
+                <label htmlFor="customer-message">Tell Us About Your Requirements *</label>
+                <textarea id="customer-message" name="message" rows="4" value={customer.message} onChange={updateCustomer}
+                  placeholder="Briefly describe what assistance you need..." required/>
               </div>
 
               <label className="consent-checkbox">
                 <input type="checkbox"   checked={consent}  onChange={(e) => setConsent(e.target.checked)} required />
-                <span>
-                  I agree to be contacted regarding this enquiry and consent to the processing of my submitted information.
-                </span>
+                <span> I agree to be contacted regarding this enquiry and consent to the processing of my submitted information.</span>
               </label>
 
               {error && ( <p className="form-error">{error}</p>)}
