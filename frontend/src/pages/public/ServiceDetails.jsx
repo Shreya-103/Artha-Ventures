@@ -136,13 +136,8 @@ function ServiceDetails() {
         <div className="container enquiry-layout">
 
           <div className="enquiry-intro service-enquiry-heading">
-            {/* <span className="section-label">
-              TAKE THE NEXT STEP
-            </span> */}
 
-            <h2 className="section-title">
-              Let's Discuss Your Requirements
-            </h2>
+            <h2 className="section-title">Let's Discuss Your Requirements</h2>
 
             <p className="section-description">
               Interested in {service.name.toLowerCase()}?
@@ -153,12 +148,8 @@ function ServiceDetails() {
 
           <div className="dynamic-enquiry-form">
             <form onSubmit={handleSubmit}>
-
               <h2>Service Enquiry</h2>
-
-              <p className="form-note">
-                Enquiring about: <strong>{service.name}</strong>
-              </p>
+              <p className="form-note">Enquiring about: <strong>{service.name}</strong> </p>
 
               <div className="dynamic-form-group">
                 <label htmlFor="customer-name">Full Name*</label>
