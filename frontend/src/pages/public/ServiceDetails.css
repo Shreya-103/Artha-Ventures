@@ -311,7 +311,7 @@
 }
 
 .enquiry-success p {
-  color: var(green);
+  color: green;
 }
 
 .tracking-id {
@@ -372,10 +372,6 @@
   }
 }
 
-
-/* ==========================================
-   SERVICE DETAILS - FINAL ALIGNMENT FIX
-========================================== */
 
 /* HERO */
 .service-detail-hero {
