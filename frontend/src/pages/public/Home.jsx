@@ -71,20 +71,23 @@ function Home() {
         </div>
       </section>
 
-      <section className="section home-intro">
-        <div className="container">
-          {/* <span className="section-label">ABOUT ARTHA VENTURES</span> */}
-          <h2 className="section-title">
-            Turning business aspirations into opportunities.
-          </h2>
-          <p className="section-description">
-            Every business has a different starting point and a different
-            ambition. Artha Ventures brings together business support
-            services to help entrepreneurs and organisations navigate
-            registrations, compliance, funding opportunities and growth.
-          </p>
-        </div>
-      </section>
+      
+<section className="section home-intro">
+  <div className="container">
+    <h2 className="section-title intro-title">
+      Turning business aspirations into {"\n"}
+      <span>Opportunities...</span>
+    </h2>
+
+    <p className="section-description intro-description">
+      Every business has a different starting point and a different
+      ambition. Artha Ventures brings together business support
+      services to help entrepreneurs and organisations navigate
+      registrations, compliance, funding opportunities and growth.
+    </p>
+  </div>
+</section>
+
 
       <section className="section home-audiences">
         <div className="container">
@@ -139,7 +142,6 @@ function Home() {
       <section className="section home-approach">
         <div className="container home-approach-grid">
           <div>
-            {/* <span className="section-label">OUR APPROACH</span> */}
             <h2 className="section-title">
               The right guidance makes a difference.
             </h2>

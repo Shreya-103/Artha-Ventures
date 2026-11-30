@@ -7,16 +7,14 @@ export const servicesData = [
     name: "Business Registration",
     // category: "BUSINESS SETUP",
     slug: "business-registration",
-    description:
-      "Get assistance with business setup, company registration and choosing the right business structure.",
+    description: "Get assistance with business setup, company registration and choosing the right business structure.",
   },
   {
     id: 2,
     name: "Legal & Protection",
     // category: "LEGAL SERVICES",
     slug: "legal-protection",
-    description:
-      "Get support with essential legal documentation and business protection requirements.",
+    description: "Get support with essential legal documentation and business protection requirements.",
   },
   {
     id: 3,
@@ -62,10 +60,7 @@ function Services() {
         <div className="container">
           {/* <span className="section-label">WHAT WE OFFER</span> */}
           <h1 className="section-title">Our Services</h1>
-          <p className="section-description">
-            Practical business solutions to help you start,
-            strengthen and grow your business.
-          </p>
+          <p className="section-description">Practical business solutions to help you start, strengthen and grow your business. </p>
         </div>
       </section>
 

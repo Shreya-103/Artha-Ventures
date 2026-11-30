@@ -66,26 +66,79 @@
   letter-spacing: 1px;
 }
 
-.home-intro,.home-audiences,.home-services,.home-approach,.home-cta {
+.home-audiences,.home-services,.home-approach,.home-cta {
   text-align: center;
 }
 
-.home-intro .section-title,.home-audiences .section-title,.home-services .section-title,
+.home-audiences .section-title,.home-services .section-title,
 .home-approach .section-title, .home-cta .section-title {
   max-width: 750px;
   margin-left: auto;
   margin-right: auto;
 }
 
-.home-intro .section-description,.home-audiences .section-description,.home-services .section-description {
+.section-description,.home-audiences .section-description,.home-services .section-description {
   max-width: 650px;
   margin-left: auto;
   margin-right: auto;
   text-align: center;
 }
 
+/* .home-intro {
+  background: var(--background); /*#fff
+} */
+
 .home-intro {
-  background: var(--background); /*#fff*/
+  background: var(--background);
+  overflow: hidden;
+}
+
+.home-intro .intro-title {
+  opacity: 0;
+  animation: introSlideLeft 1s ease forwards;
+  animation-delay: 1s;
+}
+
+.home-intro .intro-title span {
+  color: var(--orange);
+  display: inline-block;
+}
+
+.home-intro .intro-description {
+  opacity: 0;
+  animation: introSlideRight 1s ease forwards;
+  animation-delay: 2s;
+}
+
+@keyframes introSlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-70px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes introSlideRight {
+  from {
+    opacity: 0;
+    transform: translateX(70px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-intro .intro-title,
+  .home-intro .intro-description {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .home-audiences {
@@ -168,7 +221,7 @@
 
 .home-approach-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns:1fr 1fr;
   gap: 30px;
   justify-items: center;
 }
@@ -188,7 +241,7 @@
 
 .approach-points strong {
   color: var(--orange);
-  margin-right: 12px;
+  /* margin-right: 12px; */
 }
 
 .home-cta {

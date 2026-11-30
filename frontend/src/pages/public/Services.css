@@ -8,6 +8,7 @@
 .services-hero .container {
   max-width: 850px;
   margin: 0 auto;
+  max-height: 450px;
 }
 
 .services-hero .section-title {
@@ -137,6 +138,7 @@
   line-height: 1.8;
   max-width: 600px;
   margin: 0 auto 25px;
+  font-size: 16px;
 }
 
 .services-cta .service-link {

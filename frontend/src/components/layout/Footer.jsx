@@ -43,7 +43,7 @@ export default function Footer() {
             WhatsApp Us
           </a>
           <a href={`tel:+${whatsappNumber}`}> +91 98999 02568</a>
-          <a href="mailto:support@arthovista.com">@Mail Us</a>
+          <a href="connect@arthaventures.co.in">@Mail Us</a>
         </div>
 
         {/* Social Media */}
